@@ -71,13 +71,26 @@
       margin: 0 0 18px 0;
   }
   
-  .graphic-frame {
+    .graphic-frame {
       background-color: #efe7eb;
       padding: 75px 60px 80px 60px;
       margin: 20px 0 60px 0;
       box-sizing: border-box;
       border-radius: 20px;
     }
+  
+    .graphic-grid {
+      column-count: 2;
+      column-gap: 30px;
+      padding: 0;
+    }
+  
+    .graphic-grid img {
+    width: 100%;
+    height: auto;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+    display: block;
+  }
   
     .photography-frame {
       background-color: #d3e6ed;
@@ -137,8 +150,14 @@
     </header>
     
     <section id="graphics" class="graphic-frame">
-          <h2 class="section-header">GRAPHICS</h2>
-  
+        <h2 class="section-header">GRAPHICS</h2>
+        <div class="graphic-grid">
+          <div class="graphc-grid"><img src="Magazine1.jpg" alt="Magazine1"></div>
+          <div class="graphc-grid"><img src="Magazine2.jpg" alt="Magazine2"></div>
+          <div class="graphc-grid"><img src="Magazine3.jpg" alt="Magazine3"></div>
+          <div class="graphc-grid"><img src="Magazine4.jpg" alt="Magazine4"></div>
+
+      </div>
     </section>
     
     <section id="photography" class="photography-frame">
