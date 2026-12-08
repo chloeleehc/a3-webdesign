@@ -71,46 +71,33 @@
       padding: 100px 80px 100px 80px;
       font-size: 60px;
       margin: 0 0 20px 0;
-  }
+    }
   
-    .project-intro {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 10px;
-      align-items: center;
+    .magazine-intro {
+      width: 100%;
       margin-top: 20px;
       margin-bottom: 30px;
-    }
+  }
   
-    .project-intro img {
-      width: 100%;
-      height: auto;
-      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
-      display: block;
-    }
-  
-    .project img {
-      width: 100%;
-      height: auto;
-      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
-      display: block;
-    }
-  
-    .graphic-frame {
+    .magazine-frame {
       background-color: #efe7eb;
-      padding: 30px 50px 30px 50px;
-      margin: 20px 0 60px 0;
+      padding: 20px 60px 90px 60px;
       box-sizing: border-box;
       border-radius: 20px;
     }
   
-    .graphic-grid {
-      column-count: 2;
-      column-gap: 20px;
-      margin: 20px 0 0 0;
+    .magazine-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px 20px;
+      margin: 0 0 90px 0;
     }
   
-    .graphic-grid img {
+    .magazine-grid-item {
+      overflow: hidden;
+    }
+  
+    .magazine-grid-item img {
       width: 100%;
       height: auto;
       margin: 0;
@@ -119,17 +106,30 @@
       transition: transform 0.25s ease;
     }
   
-    .graphic-grid img:hover {
-      transform: scale(1.05);
+    .magazine-grid-item img:hover {
+      transform: scale(1.1);
+    }
+  
+    .website-intro {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 30px;
+      align-items: center;
+      margin-top: 75px;
+      margin-bottom: 30px;
     }
   
     .website-grid {
       column-count: 2;
       column-gap: 30px;
-      padding:  0;
+      padding: 0;
     }
   
      .web-mockup {
+      width: 100%;
+      height: auto;
+      display: block;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
       border-radius: 20px;
     }
   
@@ -216,27 +216,25 @@
     <h1 class="page-title">Welcome to<br>My Project Gallery</h1>
     </header>
     
-    <section id="graphics" class="graphic-frame">
+    <section id="graphics" class="magazine-frame">
         <h2 class="section-header">GRAPHICS</h2>
-      <div class="project-intro">
-        <div>
+      <div class="magazine-intro">
           <h3><strong>Magazine Design</strong></h3>
           <p>My first year design class final project was to make a magazine that talks about ourselves and reflect to ourslves.<br>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt <br> ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris <br>nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
-        </div>
-          <div><img src="Magazine1.jpg" alt="Magazine1"></div>
-        </div>
-        <div class="graphic-grid">
-          <div class="graphc-grid"><img src="Magazine2.jpg" alt="Magazine2"></div>
-          <div class="graphc-grid"><img src="Magazine3.jpg" alt="Magazine3"></div>
-          <div class="graphc-grid"><img src="Magazine4.jpg" alt="Magazine4"></div>
       </div>
-      <div class="project-intro">
-        <div><img src="WebMockup.png" alt="Website Redesign Mockup" class="web-mockup"></div>
+      <div class="magazine-grid">
+          <div class="magazine-grid-item"><img src="Magazine1.jpg" alt="Magazine1"></div>
+          <div class="magazine-grid-item"><img src="Magazine2.jpg" alt="Magazine2"></div>
+          <div class="magazine-grid-item"><img src="Magazine3.jpg" alt="Magazine3"></div>
+          <div class="magazine-grid-item"><img src="Magazine4.jpg" alt="Magazine4"></div>
+      </div>
+      <div class="website-intro">
         <div>
           <h3><strong>Website Redesign</strong></h3>
           <p>Website Redeign on the Fritters Co.<br>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt <br> ut labore et dolore magna aliqua. Ut enim ad minim veniam, ullamco laboris <br>nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
         </div>
-      </div>
+        <div><img src="WebMockup.png" alt="Website Redesign Mockup" class="web-mockup"></div>
+        </div>
       <div class="website-grid">
         <div class="website-grid-item"><img src="HOMEPAGE.png" alt="Website Redesign"></div>
         <div class="website-grid-item"><img src="ABOUTUS.png" alt="Website Redesign"></div>
