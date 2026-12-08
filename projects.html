@@ -37,7 +37,7 @@
     nav {
       font-family: "Inter", sans-serif;
       background-color: rgba(237, 235, 232, 0.5);
-      letter-spacing: 0.05;
+      letter-spacing: 0.05em;
       height: 45px;
       line-height: 45px;
       padding: 10px 40px;
@@ -107,7 +107,7 @@
     }
   
     .magazine-grid-item img:hover {
-      transform: scale(1.1);
+      transform: scale(1.05);
     }
   
     .website-intro {
@@ -201,21 +201,43 @@
     }
 
   
+   .videography-frame {
+      background-color: #dce8dc;
+      padding: 75px 60px 80px 60px;
+      margin: 20px 0 60px 0;
+      box-sizing: border-box;
+      border-radius: 20px;
+      text-align: center;
+    }
   
+    .video-frame {
+      max-width: 800px;
+      margin: 0 auto 100px auto;
+      aspect-ratio: 16/9;
+      overflow: hidden;
+      background-color: #1A1A1A;
+    }
   
+    .video-frame iframe {
+      width: 100%;
+      height: 100%;
+      border: 20px solid #d9d9d9e8;
+      box-sizing: border-box;
+      display: block;
+    }
 
-  .contact-footer {
-    padding: 40px 180px 65px 180px;
-    text-align: center;
-  }
+    .contact-footer {
+      padding: 40px 180px 65px 180px;
+      text-align: center;
+    }
   
-  .connect-wrapper {
-    position: relative;
-    display: block;
-    max-width: 500px;
-    width: 100%;
-    margin: 0 auto 42px auto;
-  }
+    .connect-wrapper {
+      position: relative;
+      display: block;
+      max-width: 500px;
+      width: 100%;
+      margin: 0 auto 42px auto;
+    }
   .connect-heading {
     position: absolute;
     top: 50%;
@@ -259,7 +281,7 @@
   <div class="container">
     <nav>
     <ul>
-      <a href="index.html#home"><img src="AppleFolder.png" width="42" alt="Apple Folder>"></a>
+      <a href="index.html#home"><img src="AppleFolder.png" width="42" height="42" alt="Apple Folder>"></a>
       <li><a href="index.html#home">home</a></li>
       <li><a href="projects.html">projects</a></li>
       <li><a href="index.html#about">about</a></li>
@@ -273,7 +295,7 @@
         <h2 class="section-header">GRAPHICS</h2>
       <div class="magazine-intro">
           <h3><strong>Magazine Design</strong></h3>
-          <p>Created as a first-year design class final project. This magazine is a personal reflection on self, interest and experience throughout the course.</p>
+          <p>Created as a first-year design class final project. This magazine is a personal reflection on myself, my interest in design and my experiences throughout the course.</p>
       </div>
       <div class="magazine-grid">
           <div class="magazine-grid-item"><img src="Magazine1.jpg" alt="Magazine1"></div>
@@ -286,7 +308,7 @@
           <h3><strong>Website Redesign</strong></h3>
           <p>This goal of this project was to redesign websites that needs to be polish. The Fritter Co. is one of my favourite apple fritter store, however their websites are poorly construsted. Therefore I chose to redesign their website and present with cleaner strcture, stronger visual hierarchy, and a cohesive layout across homepage, about us page, menu, and contact page while preserving the characteristic of the brand.  </p>
         </div>
-        <div><img src="WebMockup.png" alt="Website Redesign Mockup" class="web-mockup"></div>
+        <div><img src="WebMockup.png" width="1200" height="800" alt="Website Redesign Mockup" class="web-mockup"></div>
         </div>
       <div class="website-grid">
         <div class="website-grid-item"><img src="HOMEPAGE.png" alt="Website Redesign"></div>
@@ -310,13 +332,29 @@
       <div class="photography-grid"><img src="IMG_5892.jpg" alt="Traffic Light"></div>
       </div>
       </section>
+        <section id="videos" class="videography-frame">
+        <h2 class="section-header">VIDEOGRAPHY</h2>
+          <h3><strong>Documentary - Hit the Beat</strong></h3>
+          <p>
+            A documentary about Heabeat Dance Crew, from Waterloo, behind the scene of them running a dance cover. Members share about their feeling and experience in dancing and interest in kpop.
+          </p>
+          <div class="video-frame">
+              <iframe src="https://www.youtube.com/embed/f3W7HmkAJaE" title="Documentary" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+          <h3><strong>Silent Video - Lost in Wonderland</strong></h3>
+          <p>A silent video caputring a day in Canada's Wonderland </p>
+          <div class="video-frame">
+              <iframe src="https://www.youtube.com/embed/DMtZb8jvzMc" title="Documentary" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+    </section>
+    
           <footer class="contact-footer">
         <div class="connect-wrapper">
         <img src="HighlightBar.png" alt="hightlight bar" class="connect-img">
       <h2 class="connect-heading">Connect with me</h2>
          </div>
       <div class="contact-row">
-        <a href="mailto:chloeleehc@gmail.com">chloeleehc@gmail.com</a>
+        <a href="mailto:c429lee@uwaterloo.ca">c429lee@uwaterloo.ca</a>
         <a href="https://www.instagram.com/chloeleeee._" target="_blank">@chloeleeee._</a>
         </div>
       <p class="location-text">Waterloo, Ontario</p>
