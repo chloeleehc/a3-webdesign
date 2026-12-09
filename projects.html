@@ -34,6 +34,7 @@
       box-sizing: border-box;
     }
   
+/* Sticky Navigation bar */ 
     nav {
       font-family: "Inter", sans-serif;
       background-color: rgba(237, 235, 232, 0.5);
@@ -73,6 +74,7 @@
       margin: 0 0 20px 0;
     }
   
+/* Graphics section */  
     .magazine-intro {
       width: 100%;
       margin-top: 20px;
@@ -81,7 +83,7 @@
   
     .magazine-frame {
       background-color: #efe7eb;
-      padding: 75px 60px 80px 60px;
+      padding: 75px 60px 80px 60px; /* Gemini: Adjusted spacing/padding */
       box-sizing: border-box;
       border-radius: 20px;
     }
@@ -94,7 +96,7 @@
     }
   
     .magazine-grid-item {
-      overflow: hidden;
+      overflow: hidden; /* Gemini: Keepi hover inside grid item */
     }
   
     .magazine-grid-item img {
@@ -152,6 +154,7 @@
       transform: scale(1.02);
     } 
   
+  /* Photography Section */
     .photography-frame {
       background-color: #d3e6ed;
       padding: 75px 60px 80px 60px;
@@ -200,7 +203,7 @@
       margin: 0 0 18px 0;
     }
 
-  
+  /* Videography section */
    .videography-frame {
       background-color: #dce8dc;
       padding: 75px 60px 80px 60px;
@@ -212,14 +215,15 @@
   
     .videography-frame p{
       max-width: 800px;
-      margin: 0 auto 24px auto;
+      margin: 0 auto 24px auto; /* Gemini: Adjusted paragraph spacing above video frame */
       line-height: 1.5;
       font-size: 20px;
     }
+  
     .video-frame {
       max-width: 800px;
       margin: 0 auto 100px auto;
-      aspect-ratio: 16/9;
+      aspect-ratio: 16/9; /* Gemini: Setting 16:9  ratio for iframe */
       overflow: hidden;
       background-color: #1A1A1A;
     }
@@ -232,6 +236,7 @@
       display: block;
     }
 
+  /* Footer */
     .contact-footer {
       padding: 40px 180px 65px 180px;
       text-align: center;
@@ -244,6 +249,7 @@
       width: 100%;
       margin: 0 auto 42px auto;
     }
+  
   .connect-heading {
     position: absolute;
     top: 50%;
@@ -281,6 +287,19 @@
     margin: 0;
     text-align: center;
   }
+  
+  .summary-table {
+    width: 100%;
+    font-size: 16px;
+    text-align: center;
+  }
+  
+  .summary-table th, .summary.table td {
+    padding: 14px 10px;
+    border-bottom: 1px solid #e2e2e2e2;
+  }
+  
+  
   </style>
   </head>
 <body>
@@ -296,7 +315,7 @@
     <header class="page-header">
     <h1 class="page-title">Welcome to<br>My Project Gallery</h1>
     </header>
-    
+    <!--Gracphic Sections --> 
     <section id="graphics" class="magazine-frame">
         <h2 class="section-header">GRAPHICS</h2>
       <div class="magazine-intro">
@@ -323,7 +342,7 @@
         <div class="website-grid-item"><img src="CONTACTUS.png" alt="Website Redesign"></div>
       </div>
     </section>
-    
+    <!-- Photography Section -->
     <section id="photography" class="photography-frame">
       <h2 class="section-header">PHOTOGRAPHY</h2>
     <div class="photo-grid">
@@ -342,21 +361,54 @@
         <h2 class="section-header">VIDEOGRAPHY</h2>
           <h3><strong>Documentary - Hit the Beat</strong></h3>
           <p>
-            A behind-the-scenes documentary following Heabeat Dance Crew in Waterloo as they prepare and film a dance cover. Throughout the documentary, members share their feelings, dance experiences and love for K-pop. 
+            A behind-the-scenes documentary following Haebeat Dance Crew in Waterloo as they prepare and film a dance cover. Throughout the documentary, members share their feelings, dance experiences and love for K-pop. 
           </p>
           <div class="video-frame">
+            <!-- Gemini: Set up YouTube iframe embed for both youtube videos  -->
               <iframe src="https://www.youtube.com/embed/f3W7HmkAJaE" title="Documentary" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
           </div>
           <h3><strong>Silent Video - Lost in Wonderland</strong></h3>
-          <p>A silent video caputring a day at Canada's Wonderland focusing on excitements, sight, colour and atmosphere of the park from morning to night. </p>
+          <p>A silent video capturing a day at Canada's Wonderland focusing on excitements, sight, colour and atmosphere of the park from morning to night. </p>
           <div class="video-frame">
-              <iframe src="https://www.youtube.com/embed/DMtZb8jvzMc" title="Documentary" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+              <iframe src="https://www.youtube.com/embed/DMtZb8jvzMc" title="Silent Video" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
           </div>
     </section>
     
+    <!-- Project Overview Table Section -->
+    <section class="summary-table"> <!-- Gemini:  HTML table for project summary -->
+      <h2 style="margin-bottom: 30px;">PROJECT OVERVIEW</h2>
+      <table class="summary-table">
+        <thead>
+          <tr>
+            <th>Category</th>
+            <th>Project</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Graphics</td>
+            <td>Magazine Design</td>
+          </tr>
+          <tr>
+            <td>Graphics</td>
+            <td>Website Redesign</td>
+          </tr>
+          <tr>
+            <td>Documentary</td>
+            <td>Hit the Beat</td>
+          </tr>
+          <tr>
+            <td>Videography</td>
+            <td>Lost in Wonderland</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+    
+    <!-- Footer -->
           <footer class="contact-footer">
         <div class="connect-wrapper">
-        <img src="HighlightBar.png" alt="hightlight bar" class="connect-img">
+        <img src="HighlightBar.png" alt="highlight bar" class="connect-img">
       <h2 class="connect-heading">Connect with me</h2>
          </div>
       <div class="contact-row">
@@ -365,6 +417,11 @@
         </div>
       <p class="location-text">Waterloo, Ontario</p>
       </footer>
+  <section class="ai-disclosure">
+    <p style="font-size: 12px ; text-align: center ;">
+      AI DISCLOUSRE <br>While developing my website portfolio for Assignment 3, I used Google Gemini as coding and editing assistant. I created my high-fidelity mock up and site structure before coding, and AI helped me to fix errors, refine layout, spacing and polish my wordings. 	One specific section where I relied on AI guidance was the Videography section, where I need to embed YouTube videos and display their thumbnail directly on the page. Since I’ve never worked with iframe elements, Gemini guided me through how to use iframe tags and embed URL to help set up the video blocks properly. I also asked for help to refine hover, and image framing so that they look smooth and stayed cleanly within the frame. Since there are a lot of blocks needed, I ask AI to help refine or rename those CSS blocks to make my code easier to read and clear. Additionally, AI was significantly useful in fixing spacing, layout alignments and minor syntax error across my sections. It helped me to adjust margins, paddings, column and grid to make sure that elements were sit properly within the layout and catching small coding mistakes, such as missing units like em, px, and % that netnet does not show. Finally, I used AI to proofread and polish the grammar and phrasing in my projects introductions while keeping my own ideas. 
+    </p>
+  </section>
   </div>
   </body>
 </html>
